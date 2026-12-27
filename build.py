@@ -3,8 +3,10 @@ import datetime, html, re, urllib.request, xml.etree.ElementTree as ET
 # Swap any feed address to change a section: (heading, feed, number of stories)
 SECTIONS = [
     ("Good news", "https://www.goodnewsnetwork.org/feed/", 1),
-    ("Chemistry", "https://www.chemistryworld.com/features", 1, "https://cen.acs.org/index.html",1),
-    ("Politics", "https://feeds.bbci.co.uk/news/world/rss.xml", 2, "https://www.rte.ie/news/", 1),
+    ("Chemistry", "https://www.chemistryworld.com/413.rss", 1),
+        ("", "https://cen.acs.org/feeds/rss/latestnews.xml", 1),
+    ("Politics", "https://feeds.bbci.co.uk/news/world/rss.xml", 2), 
+        ("", "https://www.rte.ie/news/", 1),
 ]
 
 def clean(text):
@@ -32,7 +34,7 @@ for name, url, count in SECTIONS:
     except Exception as e:
         print(name, "failed:", e)
         content = "<p>This section couldn’t load today.</p>"
-    body += "<h2>%s</h2>%s" % (name, content)
+    body += ("<h2>%s</h2>" % name if name else "") + content
 
 today = datetime.date.today().strftime("%A, %d %B %Y")
 page = f"""<!doctype html><html><head><meta charset="utf-8">

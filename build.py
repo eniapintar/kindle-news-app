@@ -4,9 +4,9 @@ import datetime, html, re, urllib.request, xml.etree.ElementTree as ET
 SECTIONS = [
     ("Good news", "https://www.goodnewsnetwork.org/feed/", 1),
     ("Chemistry", "https://www.chemistryworld.com/413.rss", 1),
-        ("", "https://cen.acs.org/feeds/rss/latestnews.xml", 1),
+    ("", "https://cen.acs.org/feeds/rss/latestnews.xml", 1),
     ("Politics", "https://feeds.bbci.co.uk/news/world/rss.xml", 2), 
-        ("", "https://www.rte.ie/news/", 1),
+    ("", "https://www.rte.ie/news/", 1),
 ]
 
 def clean(text):

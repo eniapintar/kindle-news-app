@@ -3,7 +3,7 @@ import datetime, html, re, urllib.request, xml.etree.ElementTree as ET
 # Swap any feed address to change a section: (heading, feed, number of stories)
 SECTIONS = [
     ("Good news", "https://www.goodnewsnetwork.org/feed/", 1),
-    ("Chemistry", "https://www.chemistryworld.com/413.rss", 1),
+    ("Chemistry", "https://www.chemistryworld.com/409.rss", 1),
     ("", "https://cen.acs.org/feeds/rss/latestnews.xml", 1),
     ("Politics", "https://feeds.bbci.co.uk/news/world/rss.xml", 2), 
     ("", "https://www.rte.ie/feeds/rss/?index=/news/", 1),

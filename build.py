@@ -4,7 +4,7 @@ import datetime, html, re, urllib.request, xml.etree.ElementTree as ET
 SECTIONS = [
     ("Good news", "https://www.goodnewsnetwork.org/feed/", 1),
     ("Chemistry", "https://www.chemistryworld.com/409.rss", 1),
-    ("", "https://cen.acs.org/feeds/rss/latestnews.xml", 1),
+    ("", "https://cen.acs.org/feeds/rss/topic/acsNews.xml", 1),
     ("Politics", "https://feeds.bbci.co.uk/news/world/rss.xml", 2), 
     ("", "https://www.rte.ie/feeds/rss/?index=/news/", 1),
 ]
